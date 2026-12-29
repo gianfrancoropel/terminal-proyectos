@@ -24,10 +24,11 @@ La pestaña 1 arranca enfocada. `claude` y `lazygit` se ejecutan en paneles lado
 
 ## Instalación
 
-1. Cloná el repositorio, por ejemplo en `$HOME\terminal-proyectos`:
+1. Cloná el repositorio, por ejemplo en `$HOME\terminal-proyectos`, y entrá a la carpeta:
 
    ```powershell
    git clone https://github.com/gianfrancoropel/terminal-proyectos.git "$HOME\terminal-proyectos"
+   Set-Location "$HOME\terminal-proyectos"
    ```
 
 2. Creá el archivo local de proyectos copiando el ejemplo y editándolo:
